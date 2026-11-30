@@ -17,15 +17,15 @@ export async function CatalogPage() {
           [selectedCategory]
         )
 
-        //filter sub category
-        const filterSubCategories = useMemo(
-            () => catalog.subCategories.filter((sub) => sub.categoryId === selectedSubCategory),
+        //filter brand
+        const filterBrands = useMemo(
+            () => catalog.brands.filter((brand) => brand.subCategoryId === selectedSubCategory),
             [selectedSubCategory]
         )
 
-        //filter brand
-        const filterBrand = useMemo(
-            () => catalog.brands.filter((sub) => sub.subCategoryId === selectedBrand),
+        //filter products
+        const filterProducts = useMemo(
+            () => catalog.products.filter((product) => product.brandId === selectedBrand),
             [selectedBrand]
         )
 
