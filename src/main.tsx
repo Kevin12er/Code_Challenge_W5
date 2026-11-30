@@ -8,8 +8,8 @@ import { catalogLoader } from './loaders/catalogLoader'
 
 const router = createBrowserRouter([{
   path: '/',
-  element: <CatalogPage />,
-  loader: catalogLoader
+  element: <CatalogPage />, 
+  loader: catalogLoader //loader disini aku serahkan ke router, tidak menggunakan catalogrouter(), supaya routerlah yang memutuskan jika url path nya cocok lalu dijalankan
 }])
 
 createRoot(document.getElementById('root')!).render(
