@@ -31,3 +31,7 @@ Soal mewajibkan React Router DOM dengan Data API (`createBrowserRouter` dan
 Tidak. Vite hanya dipakai untuk membuat dan menjalankan project. Seluruh kode
 aplikasi tetap ditulis dengan React, TypeScript, dan Tailwind CSS, dan perintah
 yang dipakai sama dengan Next.js (`npm run dev` dan `npm run build`).
+
+
+
+
