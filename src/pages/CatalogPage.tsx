@@ -14,7 +14,7 @@ export function CatalogPage() {
     <h1 className="text-5xl font-extrabold text-white text-center px-6 py-6 bg-amber-900  shadow-xl w-full mb-10">
       Product Catalog
     </h1>
-      <div className="p-8 font-sans max-w-5xl mx-auto">
+      <div className="p-8 font-sans w-full mx-auto">
         <CatalogBreadcrumb
           catalog={catalog}
           selectedCategory={filters.selectedCategory}

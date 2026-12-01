@@ -27,6 +27,7 @@ export function CatalogFilters({
 }: CatalogFiltersProps) {
     return (
         <>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-2">
         {/* Main Category */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 bg-gray-50 p-4 rounded-lg border">
                 <div>
@@ -80,11 +81,11 @@ export function CatalogFilters({
                 </select>
             </div>
 
-            <button type="button" onClick={onReset} className="mb-8 px-4 py-2 bg-red-500 text-white rounded">
+            <button type="button" onClick={onReset} className="mb-8 px-4 py-2 bg-red-400 text-white rounded-xl w-30 cursor-pointer hover:bg-red-600">
                     Reset Filter
             </button>
 
-
+        </div>
         </>
     )
 }

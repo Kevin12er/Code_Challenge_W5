@@ -1,0 +1,50 @@
+# Product Catalog
+
+Dynamic product catalog dengan cascading dropdown menggunakan React Router dan Tailwind CSS.
+
+## Fitur
+
+- Filter kategori, subkategori, dan brand bertingkat
+- State filter tersimpan pada URL
+- Breadcrumb dinamis
+- Daftar produk hasil filter
+- Tombol reset filter
+- Data dimuat melalui React Router loader
+
+## Screenshot
+
+### Initial State
+
+![Initial state](public/screenshoots/initial.png)
+
+Saat aplikasi pertama dibuka, subcategory dan brand dalam keadaan disabled.
+
+### Category Selected
+
+![Category selected](public/screenshoots/category.png)
+
+Memilih main category menampilkan subcategory yang relevan.
+
+### Sub-Category Selected
+
+![Sub-category selected](public/screenshoots/sub-category.png)
+
+Memilih subcategory menampilkan daftar brand.
+
+### Brand Selected
+
+![Brand selected](public/screenshoots/brands.png)
+
+Daftar produk diperbarui sesuai kategori, subcategory, dan brand.
+
+### Reset Filter
+
+![Reset filter](public/screenshoots/reset.png)
+
+Reset menghapus seluruh parameter URL dan mengembalikan aplikasi ke initial state.
+
+## Menjalankan Aplikasi
+
+```bash
+npm install
+npm run dev
