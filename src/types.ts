@@ -3,19 +3,19 @@ export interface Category {
     name: string;   
 }
 
-export interface subCategory {
+export interface SubCategory {
     id: string;
     categoryId: string;
     name: string;
 }
 
-export interface brandCategory {
+export interface Brand {
     id: string;
     subCategoryId: string;
     name: string;
 }
 
-export interface productsCategory {
+export interface Product {
     id: string;
     brandId: string;
     name: string;
@@ -24,7 +24,7 @@ export interface productsCategory {
 
 export interface Catalog {
     categories: Category[];
-    subCategories: subCategory[];
-    brands: brandCategory[];
-    products: productsCategory[];
+    subCategories: SubCategory[];
+    brands: Brand[];
+    products: Product[];
 }
