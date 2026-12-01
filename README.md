@@ -11,6 +11,27 @@ Dynamic product catalog dengan cascading dropdown menggunakan React Router dan T
 - Tombol reset filter
 - Data dimuat melalui React Router loader
 
+## Struktur folder
+```
+src
+├── components
+│   └── catalog
+│       ├── CatalogBreadcrumb.tsx
+│       ├── CatalogFilters.tsx
+│       └── ProductList.tsx
+├── data
+│   └── catalog.json
+├── hooks
+│   └── useCatalogFilters.ts
+├── index.css
+├── loaders
+│   └── catalogLoader.ts
+├── main.tsx
+├── pages
+│   └── CatalogPage.tsx
+└── types.ts
+```
+
 ## Screenshot
 
 ### Initial State
