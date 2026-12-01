@@ -53,6 +53,7 @@ export function CatalogFilters({
                     value={selectedSubCategory}
                     onChange={(e) => onSubCategoryChange(e.target.value)}
                     className="w-full p-2 border rounded bg-gray-400"
+                    disabled={!selectedCategory}
                 >
                     <option>Select Sub-Category</option>
                     {subCategories.map((subCat) => (
@@ -70,6 +71,7 @@ export function CatalogFilters({
                     value={selectedBrand}
                     onChange={(e) => onBrandChange(e.target.value)}
                     className="w-full p-2 border rounded bg-gray-400"
+                    disabled={!selectedSubCategory}
                 >
                     <option value="">Select Brand</option>
                     {brands.map((brand) => (
