@@ -1,6 +1,6 @@
 import type { Brand, Category, SubCategory } from "../../types"
 
-interface CatalogFiltertsProps {
+interface CatalogFiltersProps {
     categories: Category[];
     subCategories: SubCategory[];
     brands: Brand[];
@@ -24,7 +24,7 @@ export function CatalogFilters({
     onSubCategoryChange,
     onBrandChange,
     onReset,
-}: CatalogFiltertsProps) {
+}: CatalogFiltersProps) {
     return (
         <>
         {/* Main Category */}
@@ -35,7 +35,7 @@ export function CatalogFilters({
                 <select 
                     value={selectedCategory}
                     onChange={(e) => onCategoryChange(e.target.value)}
-                    className="w-full p-2 border rounded bg-whte"
+                    className="w-full p-2 border rounded bg-white"
                 >
                     <option value="">Select Category...</option>
                     {categories.map((category) => (
@@ -55,7 +55,7 @@ export function CatalogFilters({
                     className="w-full p-2 border rounded bg-gray-400"
                     disabled={!selectedCategory}
                 >
-                    <option>Select Sub-Category</option>
+                    <option value="">Select Sub-Category</option>
                     {subCategories.map((subCat) => (
                         <option key={subCat.id} value={subCat.id}>{subCat.name}</option>
                     ))}
@@ -81,7 +81,7 @@ export function CatalogFilters({
             </div>
 
             <button type="button" onClick={onReset} className="mb-8 px-4 py-2 bg-red-500 text-white rounded">
-                    Reset Filters
+                    Reset Filter
             </button>
 
 
