@@ -11,6 +11,16 @@ Dynamic product catalog dengan cascading dropdown menggunakan React Router dan T
 - Tombol reset filter
 - Data dimuat melalui React Router loader
 
+## tools
+- React 
+- Typescript
+- Vite
+- React Router DOM
+- Tailwind CSS
+- ESLint
+- JSON lokal (Mock data)
+- Git dan Github untuk version control
+
 ## Struktur folder
 ```
 src
